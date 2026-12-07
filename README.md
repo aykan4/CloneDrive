@@ -4,6 +4,8 @@
 
 It replaces heavy desktop sync clients (which frequently freeze or consume gigabytes of RAM on developer workspaces containing hundreds of thousands of small files) with a ~15 MB idle-RAM event-driven daemon, a live web control panel, automated health monitoring, and one-click non-destructive restores.
 
+![CloneDrive Dashboard](docs/screenshot-dashboard.png)
+
 ---
 
 ## Why CloneDrive?
