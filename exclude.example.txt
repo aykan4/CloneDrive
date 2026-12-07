@@ -1,0 +1,33 @@
+# Dependency & package directories
+# Note: vendor, node_modules, Pods, and build are excluded CONDITIONALLY
+# (only when a regeneration manifest like package.json / composer.json / Podfile
+# exists in their parent directory). Manually vendored libraries are backed up!
+node_modules/**
+vendor/**
+Pods/**
+.venv/**
+venv/**
+
+# Build & cache directories
+build/**
+.dart_tool/**
+.next/**
+.nuxt/**
+.gradle/**
+DerivedData/**
+.parcel-cache/**
+.expo/**
+.turbo/**
+cache/**
+.cache/**
+__pycache__/**
+.symlinks/**
+.plugin_symlinks/**
+
+# OS junk files
+.DS_Store
+._*
+Thumbs.db
+
+# Prevent self-sync loops if the CloneDrive dashboard lives inside a watched folder
+web/data/**

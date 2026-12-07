@@ -1,0 +1,39 @@
+{
+  "cloud_remote": "gdrive",
+  "api_host": "127.0.0.1",
+  "api_port": 18765,
+  "data_dir": "~/Projects/CloneDrive/web/data",
+  "rclone_bin": "/opt/homebrew/bin/rclone",
+  "fswatch_bin": "/opt/homebrew/bin/fswatch",
+  "exclude_file": "~/.config/clonedrive/exclude.txt",
+  "log_file": "~/.config/clonedrive/daemon.log",
+  "alerts_file": "~/.config/clonedrive/alerts.json",
+  "health_state_file": "~/.config/clonedrive/health-state.json",
+  "restore_root": "~/Backups/Restored",
+  "debounce_seconds": 15,
+  "max_wait_seconds": 90,
+  "daily_job_log": "",
+  "mysql": {
+    "enabled": false,
+    "bin_dir": "/opt/homebrew/bin",
+    "socket": "",
+    "user": "root",
+    "backup_dir": "~/Backups/mysql",
+    "status_file": "~/.config/clonedrive/mysql-backup-status.json",
+    "script_path": "~/Projects/CloneDrive/scripts/mysql-backup.sh",
+    "keep_days": 30
+  },
+  "default_sources": [
+    {
+      "id": "projects",
+      "name": "Local Projects",
+      "type": "local",
+      "source": "~/Projects",
+      "dest": "gdrive:CloneDrive/Projects",
+      "mode": "realtime",
+      "interval_min": 0,
+      "filter_preset": "dev",
+      "enabled": true
+    }
+  ]
+}

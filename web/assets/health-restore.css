@@ -1,0 +1,52 @@
+/* CloneDrive Health Panel & Restore Modal */
+.health-panel { margin-bottom: 24px; display: flex; flex-direction: column; gap: 12px; }
+.health-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.health-item { display: flex; flex-direction: column; gap: 6px; }
+.health-item .btn { align-self: flex-start; margin-top: 6px; }
+.health-value { font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
+.health-value.ok { color: var(--green); }
+.health-value.warn { color: var(--amber); }
+.health-value.bad { color: var(--red); }
+
+.quota-bar { display: block; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.quota-bar > span { display: block; height: 100%; width: 0; background: var(--green); transition: width 0.6s ease; }
+.quota-bar.warn > span { background: var(--amber); }
+.quota-bar.bad > span { background: var(--red); }
+
+.health-alerts { display: flex; flex-direction: column; gap: 8px; }
+.health-alert {
+  border: 1px solid rgba(239, 68, 68, 0.4); background: var(--red-bg);
+  border-radius: var(--radius); padding: 10px 14px; font-size: 13px;
+}
+.health-alert strong { display: block; color: #fca5a5; margin-bottom: 2px; }
+.health-alert .since { color: var(--muted); font-size: 12px; }
+
+.restore-note { margin: 0; font-size: 12.5px; color: var(--muted); }
+.restore-note code { font-family: var(--mono); color: var(--text); }
+.restore-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.restore-path { font-family: var(--mono); font-size: 12.5px; color: var(--muted); word-break: break-all; }
+.restore-list {
+  border: 1px solid var(--border); border-radius: 10px; max-height: 320px; overflow-y: auto;
+  background: var(--bg);
+}
+.restore-row {
+  display: grid; grid-template-columns: 1fr auto auto auto; gap: 12px; align-items: center;
+  padding: 8px 12px; border-bottom: 1px solid var(--border); font-size: 13px;
+}
+.restore-row:last-child { border-bottom: none; }
+.restore-name { font-family: var(--mono); font-size: 12.5px; word-break: break-all; }
+.restore-name.dir { color: #93c5fd; cursor: pointer; }
+.restore-name.dir:hover { text-decoration: underline; }
+.restore-meta { color: var(--muted); font-size: 12px; white-space: nowrap; font-family: var(--mono); }
+.restore-empty { padding: 20px; text-align: center; color: var(--muted); font-size: 13px; }
+.restore-sub { margin: 4px 0 0; font-size: 13px; color: var(--muted); font-weight: 600; }
+.restore-jobs { display: flex; flex-direction: column; gap: 8px; }
+.restore-job {
+  border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+  display: flex; flex-direction: column; gap: 6px; font-size: 13px;
+}
+.restore-job-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.restore-job-target { font-family: var(--mono); font-size: 12px; color: var(--muted); word-break: break-all; }
+.restore-job-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.restore-job-actions select { max-width: 260px; }
+.restore-err { color: #fca5a5; font-size: 12px; }

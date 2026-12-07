@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.clonedrive.mysql-backup</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__REPO_DIR__/scripts/mysql-backup.sh</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>CLONEDRIVE_CONFIG</key>
+    <string>__CONFIG_FILE__</string>
+  </dict>
+  <!-- Runs daily at 23:00 (if Mac is asleep, runs automatically on wake) -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>23</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>__HOME__/.config/clonedrive/mysql-backup.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/.config/clonedrive/mysql-backup.log</string>
+</dict>
+</plist>

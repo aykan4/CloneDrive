@@ -1,0 +1,28 @@
+# Runtime state & secrets (NEVER commit)
+config.json
+alerts.json
+rclone.conf
+health-state.json
+mysql-backup-status.json
+web/data/*
+!web/data/.htaccess
+web/data/.token
+
+# Logs & backups
+*.log
+*.log.*
+*.bak
+*.bak-*
+*.tmp
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+Thumbs.db
+
+# IDE / Agent folders
+.vscode/
+.idea/
+.claude/
